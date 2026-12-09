@@ -1,5 +1,15 @@
 export default function ProjectCard({ project, index }) {
   return <article className="project-card">
+    {project.preview && (
+      <div className="project-preview">
+        <img
+          src={project.preview}
+          alt={project.previewAlt || `Screenshot of ${project.title}`}
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    )}
     <div className="project-top"><span className="project-number">0{index + 1}</span><span className="project-category">{project.category}</span></div>
     <h3>{project.title}</h3>
     <p>{project.description}</p>
