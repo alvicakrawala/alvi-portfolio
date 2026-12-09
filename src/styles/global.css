@@ -29,11 +29,13 @@ h1,h2,h3,p{margin-top:0}h1,h2{font-family:Manrope,sans-serif;letter-spacing:-2.8
   position: relative;
   z-index: 1;
   display: block;
-  width: min(100%, 295px);
-  height: 355px;
+  width: min(100%, 430px);
+  height: 630px;
   object-fit: contain;
   object-position: center bottom;
   filter: drop-shadow(0 18px 22px rgba(23, 32, 51, 0.10));
+
+    transform: translateY(-155px);
 }
 
 @media (max-width: 760px) {
