@@ -40,13 +40,13 @@ npm run build
 | TaskFlow | React to-do app with task management, filtering, localStorage, and routed post pages. | [GitHub](https://github.com/alvicakrawala/tugasWAD-ToDoLIST) |
 | DoggyLucu | Random dog image viewer using the Dog CEO API, async fetching, loading state, and error handling. | [GitHub](https://github.com/alvicakrawala/DoggyLucu) |
 | Cakrawala Gym | Gym landing page with membership information and a JavaScript registration price calculation. | [GitHub](https://github.com/alvicakrawala/CakrawalaGYM) |
-| Library Management Database | Academic database design project. Further implementation details will be added when its project materials are organized. | To be added |
+| Library Management Database | Academic library database design illustrated by an entity relationship diagram (ERD). | Repository link to be added |
 
 ## Project structure
 
 - `src/components/` — reusable page components
 - `src/data/` — profile, skills, and project information
 - `src/styles/` — global styles
-- `public/` — static assets
+- `public/images/` — profile portrait and project screenshot previews
 
-Project details are based on the available source code. Demo links and screenshots should be added only after each deployed project and its visuals have been checked.
+Project cards display screenshots from `public/images/`. The previews preserve the full screenshots without cropping and load lazily as visitors scroll to the projects section.
