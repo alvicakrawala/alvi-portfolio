@@ -4,6 +4,8 @@ export const projects = [
     category: 'React Web Application',
     description: 'A task management app with create, edit, delete, completion status, filtering, and browser localStorage persistence. Includes a posts listing and detail route using React Router.',
     stack: ['React', 'React Router', 'JavaScript', 'Vite', 'localStorage'],
+    preview: '/images/taskflow.webp',
+    previewAlt: 'TaskFlow to-do list application showing tasks, filters, and edit and delete controls',
     repo: 'https://github.com/alvicakrawala/tugasWAD-ToDoLIST',
   },
   {
@@ -11,6 +13,8 @@ export const projects = [
     category: 'API Integration',
     description: 'A lightweight React app that requests random dog photos from the Dog CEO API. Demonstrates asynchronous data fetching, loading feedback, and error handling.',
     stack: ['React', 'JavaScript', 'Fetch API', 'async/await', 'Vite'],
+    preview: '/images/doggylucu.webp',
+    previewAlt: 'DoggyLucu random dog image viewer showing a dog photo',
     repo: 'https://github.com/alvicakrawala/DoggyLucu',
   },
   {
@@ -18,13 +22,17 @@ export const projects = [
     category: 'Responsive Website',
     description: 'A gym landing page with class information, membership plans, benefits, location, and a registration interaction that calculates a student discount.',
     stack: ['HTML5', 'CSS3', 'JavaScript', 'DOM'],
+    preview: '/images/cakrawalagym.webp',
+    previewAlt: 'Cakrawala Gym landing page with dark fitness hero banner and navigation',
     repo: 'https://github.com/alvicakrawala/CakrawalaGYM',
   },
   {
     title: 'Library Management Database',
     category: 'Database Design',
-    description: 'An academic database design project for a library management scenario. The ERD and SQL implementation can be added as supporting project evidence.',
+    description: 'An academic library database design with entities for members, borrowing records, books, categories, authors, and a book-author relationship. The ERD demonstrates the relationships between these entities.',
     stack: ['MySQL', 'Database Design', 'ERD'],
+    preview: '/images/library-erd.webp',
+    previewAlt: 'Entity relationship diagram for a library management database',
     repo: '',
   },
 ]
