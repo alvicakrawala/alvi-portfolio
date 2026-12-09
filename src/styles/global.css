@@ -75,3 +75,32 @@ h1,h2,h3,p{margin-top:0}h1,h2{font-family:Manrope,sans-serif;letter-spacing:-2.8
     height: 292px;
   }
 }
+
+
+/* Project screenshot previews */
+.project-preview {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  margin: -25px -25px 22px;
+  border-bottom: 1px solid #edf0f4;
+  border-radius: 10px 10px 0 0;
+  background: #f7f9fc;
+}
+
+.project-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.project-card {
+  overflow: hidden;
+}
+
+@media (max-width: 430px) {
+  .project-preview {
+    margin: -20px -20px 20px;
+  }
+}
