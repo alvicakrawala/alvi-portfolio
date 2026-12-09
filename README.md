@@ -1,18 +1,52 @@
 # Muhammad Alvi Fatih — Personal Portfolio
 
-Personal portfolio website built with React and Vite.
+A personal portfolio website built with React and Vite. It introduces my learning journey in Computer Science, current technical interests, and selected academic and personal projects.
+
+## Tech stack
+
+- React
+- JavaScript
+- Vite
+- CSS
 
 ## Getting started
+
 1. Install Node.js LTS.
-2. Open this folder in VS Code.
-3. Run `npm install`.
-4. Run `npm run dev`.
+2. Clone this repository and open the project folder.
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
 5. Open the local URL shown in the terminal.
 
-## Project structure
-- `src/components/` reusable page sections
-- `src/data/` profile and project content
-- `src/styles/` global styles
-- `public/` static assets
+To create a production build, run:
 
-Project descriptions are initial drafts. Verify each feature and technology against the original source code before publishing.
+```bash
+npm run build
+```
+
+## Featured projects
+
+| Project | Description | Source |
+| --- | --- | --- |
+| TaskFlow | React to-do app with task management, filtering, localStorage, and routed post pages. | [GitHub](https://github.com/alvicakrawala/tugasWAD-ToDoLIST) |
+| DoggyLucu | Random dog image viewer using the Dog CEO API, async fetching, loading state, and error handling. | [GitHub](https://github.com/alvicakrawala/DoggyLucu) |
+| Cakrawala Gym | Gym landing page with membership information and a JavaScript registration price calculation. | [GitHub](https://github.com/alvicakrawala/CakrawalaGYM) |
+| Library Management Database | Academic database design project. Further implementation details will be added when its project materials are organized. | To be added |
+
+## Project structure
+
+- `src/components/` — reusable page components
+- `src/data/` — profile, skills, and project information
+- `src/styles/` — global styles
+- `public/` — static assets
+
+Project details are based on the available source code. Demo links and screenshots should be added only after each deployed project and its visuals have been checked.
