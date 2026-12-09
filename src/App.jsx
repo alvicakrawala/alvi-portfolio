@@ -15,9 +15,9 @@ export default function App() {
           <p className="hero-text">{profile.role}. {profile.intro}</p>
           <div className="hero-actions"><a className="button primary" href="#projects">Explore my work <span>↘</span></a><a className="text-link" href="#contact">Get in touch ↗</a></div>
         </div>
-        <div className="hero-art" aria-label="Decorative initials">
+        <div className="hero-art" aria-label="Profile photo">
           <div className="orbit orbit-one"></div><div className="orbit orbit-two"></div>
-          <div className="initials">AF<span>.</span></div><div className="orbit-label">COMPUTER SCIENCE<br />· AI · SOFTWARE</div>
+          <img className="hero-portrait" src="/images/alvi-profile.webp" alt="Portrait of Muhammad Alvi Fatih" />
         </div>
         <div className="hero-foot"><span>BASED IN INDONESIA</span><span>SCROLL TO EXPLORE ↓</span><span>01 / 05</span></div>
       </section>
