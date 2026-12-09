@@ -51,6 +51,6 @@ export default function App() {
         <div className="contact-links"><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={`mailto:${profile.email}`}>Email ↗</a></div>
       </div></section>
     </main>
-    <footer className="footer container"><span>© {new Date().getFullYear()}Muhammad Alvi Fatih</span><span>Designed & built with React + Vite</span><a href="#home">Back to top ↑</a></footer>
+    <footer className="footer container"><span>© {new Date().getFullYear()} Muhammad Alvi Fatih</span><span>Designed & built with React + Vite</span><a href="#home">Back to top ↑</a></footer>
   </div>
 }
